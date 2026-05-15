@@ -1,4 +1,4 @@
-# 
+# smart Automation for new token sniper bot | rug-pull-detection & pump-detection is the best new token sniper bot, featuring rug-pull-detection and pump-detection. Fast, smart, and
 
 
 
